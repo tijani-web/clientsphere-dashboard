@@ -1,0 +1,44 @@
+[
+  {
+    "id": "a-001",
+    "type": "comment",
+    "text": "New comment on Project 'Marketing Website Redesign'",
+    "timestamp": "2025-09-22T09:12:00Z",
+    "user": "Sam"
+  },
+  {
+    "id": "a-002",
+    "type": "update",
+    "text": "Project 'E-commerce Mobile App' marked as completed",
+    "timestamp": "2025-09-21T16:30:00Z",
+    "user": "Alex"
+  },
+  {
+    "id": "a-003",
+    "type": "create",
+    "text": "New project 'Brand Identity Package' created",
+    "timestamp": "2025-09-21T14:22:00Z",
+    "user": "Jordan"
+  },
+  {
+    "id": "a-004",
+    "type": "payment",
+    "text": "Invoice #234 for Acme Co. was paid",
+    "timestamp": "2025-09-20T11:45:00Z",
+    "user": "System"
+  },
+  {
+    "id": "a-005",
+    "type": "update",
+    "text": "Deadline extended for 'Social Media Campaign'",
+    "timestamp": "2025-09-19T13:15:00Z",
+    "user": "Taylor"
+  },
+  {
+    "id": "a-006",
+    "type": "comment",
+    "text": "Feedback provided on 'Product Landing Page'",
+    "timestamp": "2025-09-18T10:30:00Z",
+    "user": "Casey"
+  }
+]

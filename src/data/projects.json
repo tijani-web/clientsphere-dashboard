@@ -1,0 +1,134 @@
+[
+  {
+    "id": "p-001",
+    "name": "Marketing Website Redesign",
+    "client": "Acme Co.",
+    "status": "In Progress",
+    "priority": "High",
+    "deadline": "2025-10-15",
+    "budget": 4200,
+    "progress": 57,
+    "description": "Redesign for Acme company marketing site."
+  },
+  {
+    "id": "p-002",
+    "name": "E-commerce Mobile App",
+    "client": "RetailPro",
+    "status": "Completed",
+    "priority": "High",
+    "deadline": "2025-08-20",
+    "budget": 8500,
+    "progress": 100,
+    "description": "Mobile app development for retail business."
+  },
+  {
+    "id": "p-003",
+    "name": "Brand Identity Package",
+    "client": "StartupXYZ",
+    "status": "In Progress",
+    "priority": "Medium",
+    "deadline": "2025-11-05",
+    "budget": 3200,
+    "progress": 35,
+    "description": "Complete brand identity design."
+  },
+  {
+    "id": "p-004",
+    "name": "Social Media Campaign",
+    "client": "TechGiant Inc.",
+    "status": "On Hold",
+    "priority": "Medium",
+    "deadline": "2025-09-30",
+    "budget": 2800,
+    "progress": 20,
+    "description": "Q4 social media marketing campaign."
+  },
+  {
+    "id": "p-005",
+    "name": "Product Landing Page",
+    "client": "SaaS Solutions",
+    "status": "In Progress",
+    "priority": "High",
+    "deadline": "2025-10-08",
+    "budget": 1800,
+    "progress": 75,
+    "description": "Landing page for new product launch."
+  },
+  {
+    "id": "p-006",
+    "name": "Corporate Dashboard",
+    "client": "Enterprise Corp",
+    "status": "Completed",
+    "priority": "High",
+    "deadline": "2025-07-15",
+    "budget": 6200,
+    "progress": 100,
+    "description": "Internal analytics dashboard."
+  },
+  {
+    "id": "p-007",
+    "name": "UI Component Library",
+    "client": "DesignStudio",
+    "status": "In Progress",
+    "priority": "Medium",
+    "deadline": "2025-12-10",
+    "budget": 5400,
+    "progress": 40,
+    "description": "Reusable UI component system."
+  },
+  {
+    "id": "p-008",
+    "name": "Email Template System",
+    "client": "MarketingPro",
+    "status": "On Hold",
+    "priority": "Low",
+    "deadline": "2025-10-25",
+    "budget": 1500,
+    "progress": 10,
+    "description": "Responsive email template design."
+  },
+  {
+    "id": "p-009",
+    "name": "API Integration Project",
+    "client": "DataSystems",
+    "status": "Completed",
+    "priority": "High",
+    "deadline": "2025-08-12",
+    "budget": 4800,
+    "progress": 100,
+    "description": "Third-party API integration services."
+  },
+  {
+    "id": "p-010",
+    "name": "Mobile Game UI",
+    "client": "GameDev Studios",
+    "status": "In Progress",
+    "priority": "Medium",
+    "deadline": "2025-11-20",
+    "budget": 3600,
+    "progress": 60,
+    "description": "User interface for mobile game."
+  },
+  {
+    "id": "p-011",
+    "name": "Analytics Platform",
+    "client": "InsightCorp",
+    "status": "In Progress",
+    "priority": "High",
+    "deadline": "2025-12-05",
+    "budget": 9200,
+    "progress": 25,
+    "description": "Data analytics and visualization platform."
+  },
+  {
+    "id": "p-012",
+    "name": "Documentation Site",
+    "client": "DevTools Inc.",
+    "status": "Completed",
+    "priority": "Low",
+    "deadline": "2025-09-05",
+    "budget": 2200,
+    "progress": 100,
+    "description": "Technical documentation website."
+  }
+]

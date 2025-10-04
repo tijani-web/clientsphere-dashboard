@@ -1,0 +1,30 @@
+[
+  {
+    "id": "n-001",
+    "title": "Invoice paid",
+    "body": "Invoice #234 for Acme Co. was paid",
+    "time": "2025-09-21T16:12:00Z",
+    "read": false
+  },
+  {
+    "id": "n-002",
+    "title": "Project completed",
+    "body": "E-commerce Mobile App has been completed",
+    "time": "2025-09-21T14:30:00Z",
+    "read": false
+  },
+  {
+    "id": "n-003",
+    "title": "New message",
+    "body": "You have a new message from RetailPro",
+    "time": "2025-09-20T11:20:00Z",
+    "read": false
+  },
+  {
+    "id": "n-004",
+    "title": "Deadline reminder",
+    "body": "Project 'Marketing Website Redesign' due in 7 days",
+    "time": "2025-09-19T09:45:00Z",
+    "read": true
+  }
+]
